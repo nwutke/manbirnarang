@@ -1,5 +1,659 @@
 [
   {
+    "address": "535 Gibson St",
+    "city": "Tofino",
+    "price": 1799000,
+    "priceText": "$1,799,000",
+    "beds": 5,
+    "baths": 3,
+    "sqft": 2741,
+    "propertyType": "Single Family",
+    "mlsNumber": "1049621",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639327841172330000/reb1/highres/1/1049621_1.jpg",
+    "url": "https://midislandrealty.com/listing/535-gibson-st-tofino-british-columbia-v0r-2z0-30384115/"
+  },
+  {
+    "address": "4012 9th Ave",
+    "city": "Port Alberni",
+    "price": 364900,
+    "priceText": "$364,900",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1011,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055426",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639325872935800000/reb1/highres/6/1055426_1.jpg",
+    "url": "https://midislandrealty.com/listing/4012-9th-ave-port-alberni-british-columbia-v9y-4v2-30589485/"
+  },
+  {
+    "address": "3554 12th Ave",
+    "city": "Port Alberni",
+    "price": 380000,
+    "priceText": "$380,000",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 1420,
+    "propertyType": "Single Family",
+    "mlsNumber": "1054474",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639312036914000000/reb1/highres/4/1054474_1.jpg",
+    "url": "https://midislandrealty.com/listing/3554-12th-ave-port-alberni-british-columbia-v9y-5a1-30545148/"
+  },
+  {
+    "address": "202 255 Hirst Ave W",
+    "city": "Parksville",
+    "price": 389900,
+    "priceText": "$389,900",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 868,
+    "propertyType": "Single Family",
+    "mlsNumber": "1051646",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639268398983200000/reb1/highres/6/1051646_1.jpg",
+    "url": "https://midislandrealty.com/listing/202-255-hirst-ave-w-parksville-british-columbia-v9p-1p5-30368342/"
+  },
+  {
+    "address": "203 515 Marine Dr",
+    "city": "Ucluelet",
+    "price": 1100000,
+    "priceText": "$1,100,000",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1600,
+    "propertyType": "Single Family",
+    "mlsNumber": "1040660",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639187009714300000/reb1/highres/0/1040660_1.jpg",
+    "url": "https://midislandrealty.com/listing/203-515-marine-dr-ucluelet-british-columbia-v0r-3a0-29916741/"
+  },
+  {
+    "address": "110 5535 Woodland Cres E",
+    "city": "Port Alberni",
+    "price": 435000,
+    "priceText": "$435,000",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1372,
+    "propertyType": "Single Family",
+    "mlsNumber": "1029466",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639201714791100000/reb1/highres/6/1029466_1.jpg",
+    "url": "https://midislandrealty.com/listing/110-5535-woodland-cres-e-port-alberni-british-columbia-v9y-8e6-29536398/"
+  },
+  {
+    "address": "104 5535 Woodland Cres E",
+    "city": "Port Alberni",
+    "price": 435000,
+    "priceText": "$435,000",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1372,
+    "propertyType": "Single Family",
+    "mlsNumber": "1029368",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639250086973970000/reb1/highres/8/1029368_1.jpg",
+    "url": "https://midislandrealty.com/listing/104-5535-woodland-cres-e-port-alberni-british-columbia-v9y-8e6-29536401/"
+  },
+  {
+    "address": "108 5535 Woodland Cres E",
+    "city": "Port Alberni",
+    "price": 460000,
+    "priceText": "$460,000",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1372,
+    "propertyType": "Single Family",
+    "mlsNumber": "1029429",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639201714445930000/reb1/highres/9/1029429_1.jpg",
+    "url": "https://midislandrealty.com/listing/108-5535-woodland-cres-e-port-alberni-british-columbia-v9y-8e6-29536399/"
+  },
+  {
+    "address": "2876 12th Ave",
+    "city": "Port Alberni",
+    "price": 270000,
+    "priceText": "$270,000",
+    "beds": 4,
+    "baths": 2,
+    "sqft": 2005,
+    "propertyType": "Single Family",
+    "mlsNumber": "1049834",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639251605059130000/reb1/highres/4/1049834_1.jpg",
+    "url": "https://midislandrealty.com/listing/2876-12th-ave-port-alberni-british-columbia-v9y-2t4-30287319/"
+  },
+  {
+    "address": "23 1039 Tyee Terr",
+    "city": "Ucluelet",
+    "price": 515000,
+    "priceText": "$515,000",
+    "baths": 1,
+    "sqft": 454,
+    "propertyType": "Single Family",
+    "mlsNumber": "1029590",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639096997476970000/reb1/highres/0/1029590_1.jpg",
+    "url": "https://midislandrealty.com/listing/23-1039-tyee-terr-ucluelet-british-columbia-v0r-3a0-29499932/"
+  },
+  {
+    "address": "4106 Steede Ave",
+    "city": "Port Alberni",
+    "price": 765900,
+    "priceText": "$765,900",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 2732,
+    "propertyType": "Single Family",
+    "mlsNumber": "1053794",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639324266538400000/reb1/highres/4/1053794_1.jpg",
+    "url": "https://midislandrealty.com/listing/4106-steede-ave-port-alberni-british-columbia-v9y-8b6-30513906/"
+  },
+  {
+    "address": "15 4935 Broughton St",
+    "city": "Port Alberni",
+    "price": 249000,
+    "priceText": "$249,000",
+    "beds": 3,
+    "baths": 1,
+    "sqft": 960,
+    "propertyType": "Single Family",
+    "mlsNumber": "1041985",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639186829392870000/reb1/highres/5/1041985_1.jpg",
+    "url": "https://midislandrealty.com/listing/15-4935-broughton-st-port-alberni-british-columbia-v9y-8g7-29985785/"
+  },
+  {
+    "address": "Lot 2 Kirkpatrick Rd E",
+    "city": "Port Alberni",
+    "price": 299000,
+    "priceText": "$299,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055480",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639324246673100000/reb1/highres/0/1055480_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-2-kirkpatrick-rd-e-port-alberni-british-columbia-v9y-8x4-30584208/"
+  },
+  {
+    "address": "Lot 3 Kirkpatrick Rd E",
+    "city": "Port Alberni",
+    "price": 279000,
+    "priceText": "$279,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055481",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639324252904330000/reb1/highres/1/1055481_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-3-kirkpatrick-rd-e-port-alberni-british-columbia-v9y-8x4-30584320/"
+  },
+  {
+    "address": "Lot 80 Forbes Rd",
+    "city": "Ucluelet",
+    "price": 299000,
+    "priceText": "$299,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991512",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955198470000/reb1/highres/2/991512_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-80-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008709/"
+  },
+  {
+    "address": "Lot 81 Shore Pine Dr",
+    "city": "Ucluelet",
+    "price": 399000,
+    "priceText": "$399,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991514",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955196700000/reb1/highres/4/991514_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-81-shore-pine-dr-ucluelet-british-columbia-v0r-3a0-28008708/"
+  },
+  {
+    "address": "Lot 79 Forbes Rd",
+    "city": "Ucluelet",
+    "price": 499000,
+    "priceText": "$499,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991510",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955199430000/reb1/highres/0/991510_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-79-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008710/"
+  },
+  {
+    "address": "Lot 82 Shore Pine Dr",
+    "city": "Ucluelet",
+    "price": 499000,
+    "priceText": "$499,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991519",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955195030000/reb1/highres/9/991519_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-82-shore-pine-dr-ucluelet-british-columbia-v0r-3a0-28008707/"
+  },
+  {
+    "address": "Lot 77 Forbes Rd",
+    "city": "Ucluelet",
+    "price": 449000,
+    "priceText": "$449,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991503",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772944566600000/reb1/highres/3/991503_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-77-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008391/"
+  },
+  {
+    "address": "Lot 76 Forbes Rd",
+    "city": "Ucluelet",
+    "price": 449000,
+    "priceText": "$449,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991497",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772944493800000/reb1/highres/7/991497_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-76-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008392/"
+  },
+  {
+    "address": "Lot 75 Forbes Rd",
+    "city": "Ucluelet",
+    "price": 449000,
+    "priceText": "$449,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991493",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772944173700000/reb1/highres/3/991493_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-75-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008393/"
+  },
+  {
+    "address": "Lot 74 Forbes Rd",
+    "city": "Ucluelet",
+    "price": 349000,
+    "priceText": "$349,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991420",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772944161230000/reb1/highres/0/991420_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-74-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008394/"
+  },
+  {
+    "address": "Lot 78 Forbes Rd",
+    "city": "Ucluelet",
+    "price": 449000,
+    "priceText": "$449,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991508",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955200070000/reb1/highres/8/991508_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-78-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008711/"
+  },
+  {
+    "address": "Lot 101 Sitka Pl",
+    "city": "Ucluelet",
+    "price": 649000,
+    "priceText": "$649,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991669",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638773021885170000/reb1/highres/9/991669_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-101-sitka-pl-ucluelet-british-columbia-v0r-3a0-28009497/"
+  },
+  {
+    "address": "Lot 89 Shore Pine Dr",
+    "city": "Ucluelet",
+    "price": 329000,
+    "priceText": "$329,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991582",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955187830000/reb1/highres/2/991582_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-89-shore-pine-dr-ucluelet-british-columbia-v0r-3a0-28008699/"
+  },
+  {
+    "address": "Lot 95 Sitka Pl",
+    "city": "Ucluelet",
+    "price": 299000,
+    "priceText": "$299,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991627",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772967570500000/reb1/highres/7/991627_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-95-sitka-pl-ucluelet-british-columbia-v0r-3a0-28008840/"
+  },
+  {
+    "address": "Lot 94 Sitka Pl",
+    "city": "Ucluelet",
+    "price": 299000,
+    "priceText": "$299,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991624",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772967433770000/reb1/highres/4/991624_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-94-sitka-pl-ucluelet-british-columbia-v0r-3a0-28008841/"
+  },
+  {
+    "address": "Lot 96 Sitka Pl",
+    "city": "Ucluelet",
+    "price": 299000,
+    "priceText": "$299,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991630",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638772979378300000/reb1/highres/0/991630_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-96-sitka-pl-ucluelet-british-columbia-v0r-3a0-28008975/"
+  },
+  {
+    "address": "Lot 97 Marine Dr",
+    "city": "Ucluelet",
+    "price": 449000,
+    "priceText": "$449,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991652",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638773003226800000/reb1/highres/2/991652_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-97-marine-dr-ucluelet-british-columbia-v0r-3a0-28009268/"
+  },
+  {
+    "address": "Lot 98 Marine Dr",
+    "city": "Ucluelet",
+    "price": 479000,
+    "priceText": "$479,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991656",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638773010263330000/reb1/highres/6/991656_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-98-marine-dr-ucluelet-british-columbia-v0r-3a0-28009334/"
+  },
+  {
+    "address": "Lot 100 Sitka Pl",
+    "city": "Ucluelet",
+    "price": 599000,
+    "priceText": "$599,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991667",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638773021881030000/reb1/highres/7/991667_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-100-sitka-pl-ucluelet-british-columbia-v0r-3a0-28009498/"
+  },
+  {
+    "address": "Lot 99 Sitka Pl",
+    "city": "Ucluelet",
+    "price": 599000,
+    "priceText": "$599,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991663",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638773021885030000/reb1/highres/3/991663_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-99-sitka-pl-ucluelet-british-columbia-v0r-3a0-28009499/"
+  },
+  {
+    "address": "Lot 103 Shore Pine Dr",
+    "city": "Ucluelet",
+    "price": 349000,
+    "priceText": "$349,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991674",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638773021999800000/reb1/highres/4/991674_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-103-shore-pine-dr-ucluelet-british-columbia-v0r-3a0-28009494/"
+  },
+  {
+    "address": "Lot 102 Sitka Pl",
+    "city": "Ucluelet",
+    "price": 649000,
+    "priceText": "$649,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991671",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638773021999770000/reb1/highres/1/991671_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-102-sitka-pl-ucluelet-british-columbia-v0r-3a0-28009496/"
+  },
+  {
+    "address": "Lot 105 Sitka Pl",
+    "city": "Ucluelet",
+    "price": 349000,
+    "priceText": "$349,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991683",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638773046143430000/reb1/highres/3/991683_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-105-sitka-pl-ucluelet-british-columbia-v0r-3a0-28009893/"
+  },
+  {
+    "address": "Lot 104 Shore Pine Dr",
+    "city": "Ucluelet",
+    "price": 349000,
+    "priceText": "$349,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "991678",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS638773045207900000/reb1/highres/8/991678_1.jpg",
+    "url": "https://midislandrealty.com/listing/lot-104-shore-pine-dr-ucluelet-british-columbia-v0r-3a0-28009895/"
+  },
+  {
+    "address": "3039 5th Ave",
+    "city": "Port Alberni",
+    "price": 479000,
+    "priceText": "$479,000",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 2307,
+    "propertyType": "Single Family",
+    "mlsNumber": "1028663",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639257796715600000/reb1/highres/3/1028663_1.jpg",
+    "url": "https://midislandrealty.com/listing/3039-5th-ave-port-alberni-british-columbia-v9y-2e4-29492723/"
+  },
+  {
+    "address": "4 1024 Tyee Terr",
+    "city": "Ucluelet",
+    "price": 469000,
+    "priceText": "$469,000",
+    "baths": 1,
+    "sqft": 516,
+    "propertyType": "Single Family",
+    "mlsNumber": "1053593",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639292344709900000/reb1/highres/3/1053593_1.jpg",
+    "url": "https://midislandrealty.com/listing/4-1024-tyee-terr-ucluelet-british-columbia-v0r-3a0-30470003/"
+  },
+  {
+    "address": "5211 Compton Rd",
+    "city": "Port Alberni",
+    "price": 1495000,
+    "priceText": "$1,495,000",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2300,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055344",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639324114953800000/reb1/highres/4/1055344_1.jpg",
+    "url": "https://midislandrealty.com/listing/5211-compton-rd-port-alberni-british-columbia-v9y-7b5-30583124/"
+  },
+  {
+    "address": "4160 Steede Ave",
+    "city": "Port Alberni",
+    "price": 779000,
+    "priceText": "$779,000",
+    "beds": 6,
+    "baths": 5,
+    "sqft": 3588,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055345",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639323341008230000/reb1/highres/5/1055345_1.jpg",
+    "url": "https://midislandrealty.com/listing/4160-steede-ave-port-alberni-british-columbia-v9y-8b6-30580792/"
+  },
+  {
+    "address": "3713 Haslam Rd",
+    "city": "Port Alberni",
+    "price": 509000,
+    "priceText": "$509,000",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1795,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055288",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639323305434200000/reb1/highres/8/1055288_1.jpg",
+    "url": "https://midislandrealty.com/listing/3713-haslam-rd-port-alberni-british-columbia-v9y-6a5-30580413/"
+  },
+  {
+    "address": "4933 Spencer St",
+    "city": "Port Alberni",
+    "price": 209000,
+    "priceText": "$209,000",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 1078,
+    "propertyType": "Single Family",
+    "mlsNumber": "1054426",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639304632955700000/reb1/highres/6/1054426_1.jpg",
+    "url": "https://midislandrealty.com/listing/4933-spencer-st-port-alberni-british-columbia-v9t-6n7-30519305/"
+  },
+  {
+    "address": "5633 Strick Rd",
+    "city": "Port Alberni",
+    "price": 789000,
+    "priceText": "$789,000",
+    "beds": 5,
+    "baths": 3,
+    "sqft": 3169,
+    "propertyType": "Single Family",
+    "mlsNumber": "1047069",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639275125667170000/reb1/highres/9/1047069_1.jpg",
+    "url": "https://midislandrealty.com/listing/5633-strick-rd-port-alberni-british-columbia-v9y-7l5-30185870/"
+  },
+  {
+    "address": "204 5700 Pierce Rd",
+    "city": "Port Alberni",
+    "price": 510000,
+    "priceText": "$510,000",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1410,
+    "propertyType": "Single Family",
+    "mlsNumber": "1047919",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639233641058030000/reb1/highres/9/1047919_1.jpg",
+    "url": "https://midislandrealty.com/listing/204-5700-pierce-rd-port-alberni-british-columbia-v9y-0a3-30201606/"
+  },
+  {
+    "address": "5453 Woodland Cres W",
+    "city": "Port Alberni",
+    "price": 379900,
+    "priceText": "$379,900",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1111,
+    "propertyType": "Single Family",
+    "mlsNumber": "1054998",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639314688838930000/reb1/highres/8/1054998_1.jpg",
+    "url": "https://midislandrealty.com/listing/5453-woodland-cres-w-port-alberni-british-columbia-v9y-8h1-30553884/"
+  },
+  {
+    "address": "1011 Sixth Ave",
+    "city": "Ucluelet",
+    "price": 1149000,
+    "priceText": "$1,149,000",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 1768,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055080",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639320022938200000/reb1/highres/0/1055080_1.jpg",
+    "url": "https://midislandrealty.com/listing/1011-sixth-ave-ucluelet-british-columbia-v0r-3a0-30573413/"
+  },
+  {
+    "address": "202 1917 Peninsula Rd",
+    "city": "Ucluelet",
+    "price": 629000,
+    "priceText": "$629,000",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 726,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055091",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639320022936900000/reb1/highres/1/1055091_1.jpg",
+    "url": "https://midislandrealty.com/listing/202-1917-peninsula-rd-ucluelet-british-columbia-v0r-3a0-30573412/"
+  },
+  {
+    "address": "3910 3rd Ave",
+    "city": "Port Alberni",
+    "price": 949000,
+    "priceText": "$949,000",
+    "beds": 5,
+    "baths": 6,
+    "sqft": 4570,
+    "propertyType": "Single Family",
+    "mlsNumber": "1054852",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639319141207070000/reb1/highres/2/1054852_1.jpg",
+    "url": "https://midislandrealty.com/listing/3910-3rd-ave-port-alberni-british-columbia-v9y-4g2-30553885/"
+  },
+  {
+    "address": "6038 Kirkpatrick Rd E",
+    "city": "Port Alberni",
+    "price": 849000,
+    "priceText": "$849,000",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2117,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055181",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639318960884900000/reb1/highres/1/1055181_1.jpg",
+    "url": "https://midislandrealty.com/listing/6038-kirkpatrick-rd-e-port-alberni-british-columbia-v9y-8x4-30567767/"
+  },
+  {
+    "address": "6537 Fayette Rd",
+    "city": "Port Alberni",
+    "price": 1299000,
+    "priceText": "$1,299,000",
+    "beds": 3,
+    "baths": 4,
+    "sqft": 2662,
+    "propertyType": "Single Family",
+    "mlsNumber": "1048506",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639240349013600000/reb1/highres/6/1048506_1.jpg",
+    "url": "https://midislandrealty.com/listing/6537-fayette-rd-port-alberni-british-columbia-v9y-8k3-30230278/"
+  },
+  {
+    "address": "607 Pfeiffer Cres",
+    "city": "Tofino",
+    "price": 1798000,
+    "priceText": "$1,798,000",
+    "beds": 6,
+    "baths": 5,
+    "sqft": 3453,
+    "propertyType": "Single Family",
+    "mlsNumber": "1047275",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639318840679700000/reb1/highres/5/1047275_1.jpg",
+    "url": "https://midislandrealty.com/listing/607-pfeiffer-cres-tofino-british-columbia-v0r-2z0-30185869/"
+  },
+  {
+    "address": "3009 11th Ave",
+    "city": "Port Alberni",
+    "price": 540000,
+    "priceText": "$540,000",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2048,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055044",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639316356961900000/reb1/highres/4/1055044_1.jpg",
+    "url": "https://midislandrealty.com/listing/3009-11th-ave-port-alberni-british-columbia-v9y-2r1-30556855/"
+  },
+  {
+    "address": "828 Odyssey Lane",
+    "city": "Ucluelet",
+    "price": 14900000,
+    "priceText": "$14,900,000",
+    "beds": 10,
+    "baths": 13,
+    "sqft": 9557,
+    "propertyType": "Single Family",
+    "mlsNumber": "1025056",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639059299332830000/reb1/highres/6/1025056_1.jpg",
+    "url": "https://midislandrealty.com/listing/828-odyssey-lane-ucluelet-british-columbia-v0r-3a0-29332025/"
+  },
+  {
+    "address": "2848 Roseborough Ave",
+    "city": "Port Alberni",
+    "price": 779900,
+    "priceText": "$779,900",
+    "beds": 5,
+    "baths": 3,
+    "sqft": 2745,
+    "propertyType": "Single Family",
+    "mlsNumber": "1054498",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639306163089400000/reb1/highres/8/1054498_1.jpg",
+    "url": "https://midislandrealty.com/listing/2848-roseborough-ave-port-alberni-british-columbia-v9y-7v8-30524455/"
+  },
+  {
+    "address": "304 5170 Angus St",
+    "city": "Port Alberni",
+    "price": 239000,
+    "priceText": "$239,000",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 726,
+    "propertyType": "Single Family",
+    "mlsNumber": "1051998",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639274117239270000/reb1/highres/8/1051998_1.jpg",
+    "url": "https://midislandrealty.com/listing/304-5170-angus-st-port-alberni-british-columbia-v9y-8e7-30392279/"
+  },
+  {
+    "address": "3129 10th Ave",
+    "city": "Port Alberni",
+    "price": 559000,
+    "priceText": "$559,000",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 1802,
+    "propertyType": "Single Family",
+    "mlsNumber": "1029339",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639100357470500000/reb1/highres/9/1029339_1.jpg",
+    "url": "https://midislandrealty.com/listing/3129-10th-ave-port-alberni-british-columbia-v9y-4v8-29513611/"
+  },
+  {
     "address": "948 Hardy Pl",
     "city": "Tofino",
     "price": 599000,
@@ -23,32 +677,6 @@
     "url": "https://midislandrealty.com/listing/3615-lyall-point-cres-port-alberni-british-columbia-v9y-0a2-30332144/"
   },
   {
-    "address": "6131 Drinkwater Rd",
-    "city": "Port Alberni",
-    "price": 759000,
-    "priceText": "$759,000",
-    "beds": 4,
-    "baths": 3,
-    "sqft": 2150,
-    "propertyType": "Single Family",
-    "mlsNumber": "1041422",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639179097208700000/reb1/highres/2/1041422_1.jpg",
-    "url": "https://midislandrealty.com/listing/6131-drinkwater-rd-port-alberni-british-columbia-v9y-8w6-29948362/"
-  },
-  {
-    "address": "204 5700 Pierce Rd",
-    "city": "Port Alberni",
-    "price": 510000,
-    "priceText": "$510,000",
-    "beds": 2,
-    "baths": 2,
-    "sqft": 1410,
-    "propertyType": "Single Family",
-    "mlsNumber": "1047919",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639233641058030000/reb1/highres/9/1047919_1.jpg",
-    "url": "https://midislandrealty.com/listing/204-5700-pierce-rd-port-alberni-british-columbia-v9y-0a3-30201606/"
-  },
-  {
     "address": "3151 4th Ave",
     "city": "Port Alberni",
     "price": 525000,
@@ -60,45 +688,6 @@
     "mlsNumber": "1054363",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639307117266630000/reb1/highres/3/1054363_1.jpg",
     "url": "https://midislandrealty.com/listing/3151-4th-ave-port-alberni-british-columbia-v9y-4g4-30530857/"
-  },
-  {
-    "address": "5453 Woodland Cres W",
-    "city": "Port Alberni",
-    "price": 379900,
-    "priceText": "$379,900",
-    "beds": 2,
-    "baths": 2,
-    "sqft": 1111,
-    "propertyType": "Single Family",
-    "mlsNumber": "1054998",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639314688838930000/reb1/highres/8/1054998_1.jpg",
-    "url": "https://midislandrealty.com/listing/5453-woodland-cres-w-port-alberni-british-columbia-v9y-8h1-30553884/"
-  },
-  {
-    "address": "3910 3rd Ave",
-    "city": "Port Alberni",
-    "price": 949000,
-    "priceText": "$949,000",
-    "beds": 5,
-    "baths": 6,
-    "sqft": 4570,
-    "propertyType": "Single Family",
-    "mlsNumber": "1054852",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639314634939470000/reb1/highres/2/1054852_1.jpg",
-    "url": "https://midislandrealty.com/listing/3910-3rd-ave-port-alberni-british-columbia-v9y-4g2-30553885/"
-  },
-  {
-    "address": "5762 Beaver Creek Rd",
-    "city": "Port Alberni",
-    "price": 674900,
-    "priceText": "$674,900",
-    "beds": 5,
-    "baths": 3,
-    "sqft": 2695,
-    "propertyType": "Single Family",
-    "mlsNumber": "1054518",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639312920170630000/reb1/highres/8/1054518_1.jpg",
-    "url": "https://midislandrealty.com/listing/5762-beaver-creek-rd-port-alberni-british-columbia-v9y-8x5-30524182/"
   },
   {
     "address": "6155 Cherry Creek Rd",
@@ -114,19 +703,6 @@
     "url": "https://midislandrealty.com/listing/6155-cherry-creek-rd-port-alberni-british-columbia-v9y-8s6-30546426/"
   },
   {
-    "address": "5633 Strick Rd",
-    "city": "Port Alberni",
-    "price": 789000,
-    "priceText": "$789,000",
-    "beds": 5,
-    "baths": 3,
-    "sqft": 3169,
-    "propertyType": "Single Family",
-    "mlsNumber": "1047069",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639275125667170000/reb1/highres/9/1047069_1.jpg",
-    "url": "https://midislandrealty.com/listing/5633-strick-rd-port-alberni-british-columbia-v9y-7l5-30185870/"
-  },
-  {
     "address": "2881 8th Ave",
     "city": "Port Alberni",
     "price": 554900,
@@ -138,19 +714,6 @@
     "mlsNumber": "1038736",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639159373401870000/reb1/highres/6/1038736_1.jpg",
     "url": "https://midislandrealty.com/listing/2881-8th-ave-port-alberni-british-columbia-v9y-2k6-29836258/"
-  },
-  {
-    "address": "3554 12th Ave",
-    "city": "Port Alberni",
-    "price": 380000,
-    "priceText": "$380,000",
-    "beds": 3,
-    "baths": 1,
-    "sqft": 1420,
-    "propertyType": "Single Family",
-    "mlsNumber": "1054474",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639312036914000000/reb1/highres/4/1054474_1.jpg",
-    "url": "https://midislandrealty.com/listing/3554-12th-ave-port-alberni-british-columbia-v9y-5a1-30545148/"
   },
   {
     "address": "2091 Peninsula Rd",
@@ -187,19 +750,6 @@
     "mlsNumber": "1054610",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639306984458630000/reb1/highres/0/1054610_1.jpg",
     "url": "https://midislandrealty.com/listing/2349-anderson-ave-port-alberni-british-columbia-v9y-2w7-30529740/"
-  },
-  {
-    "address": "4106 Steede Ave",
-    "city": "Port Alberni",
-    "price": 789900,
-    "priceText": "$789,900",
-    "beds": 5,
-    "baths": 4,
-    "sqft": 2732,
-    "propertyType": "Single Family",
-    "mlsNumber": "1053794",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639305491036700000/reb1/highres/4/1053794_1.jpg",
-    "url": "https://midislandrealty.com/listing/4106-steede-ave-port-alberni-british-columbia-v9y-8b6-30513906/"
   },
   {
     "address": "2868 14th Ave",
@@ -254,19 +804,6 @@
     "url": "https://midislandrealty.com/listing/3782-grieve-rd-port-alberni-british-columbia-v9y-7w7-30311903/"
   },
   {
-    "address": "2848 Roseborough Ave",
-    "city": "Port Alberni",
-    "price": 779900,
-    "priceText": "$779,900",
-    "beds": 5,
-    "baths": 3,
-    "sqft": 2745,
-    "propertyType": "Single Family",
-    "mlsNumber": "1054498",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639306163089400000/reb1/highres/8/1054498_1.jpg",
-    "url": "https://midislandrealty.com/listing/2848-roseborough-ave-port-alberni-british-columbia-v9y-7v8-30524455/"
-  },
-  {
     "address": "2 3258 Alberni Hwy",
     "city": "Port Alberni",
     "price": 161900,
@@ -303,19 +840,6 @@
     "url": "https://midislandrealty.com/listing/2325-anderson-ave-port-alberni-british-columbia-v9y-2w7-30522495/"
   },
   {
-    "address": "2684 5th Ave",
-    "city": "Port Alberni",
-    "price": 459000,
-    "priceText": "$459,000",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1359,
-    "propertyType": "Single Family",
-    "mlsNumber": "1043726",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639271591080400000/reb1/highres/6/1043726_1.jpg",
-    "url": "https://midislandrealty.com/listing/2684-5th-ave-port-alberni-british-columbia-v9y-2g1-30068325/"
-  },
-  {
     "address": "2003 596 Marine Dr",
     "city": "Ucluelet",
     "price": 489000,
@@ -327,19 +851,6 @@
     "mlsNumber": "1037301",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639153205506070000/reb1/highres/1/1037301_1.jpg",
     "url": "https://midislandrealty.com/listing/2003-596-marine-dr-ucluelet-british-columbia-v0r-3a0-29801856/"
-  },
-  {
-    "address": "4933 Spencer St",
-    "city": "Port Alberni",
-    "price": 219000,
-    "priceText": "$219,000",
-    "beds": 2,
-    "baths": 1,
-    "sqft": 1078,
-    "propertyType": "Single Family",
-    "mlsNumber": "1054426",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639304632955700000/reb1/highres/6/1054426_1.jpg",
-    "url": "https://midislandrealty.com/listing/4933-spencer-st-port-alberni-british-columbia-v9t-6n7-30519305/"
   },
   {
     "address": "2880 1st Ave",
@@ -424,19 +935,6 @@
     "url": "https://midislandrealty.com/listing/5-3774-12th-ave-port-alberni-british-columbia-v9y-5a5-30342019/"
   },
   {
-    "address": "4040 Clegg Cres S",
-    "city": "Port Alberni",
-    "price": 629000,
-    "priceText": "$629,000",
-    "beds": 4,
-    "baths": 3,
-    "sqft": 2180,
-    "propertyType": "Single Family",
-    "mlsNumber": "1049793",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639250890987270000/reb1/highres/3/1049793_1.jpg",
-    "url": "https://midislandrealty.com/listing/4040-clegg-cres-s-port-alberni-british-columbia-v9y-7x5-30283135/"
-  },
-  {
     "address": "2473 8th Ave",
     "city": "Port Alberni",
     "price": 342500,
@@ -448,71 +946,6 @@
     "mlsNumber": "1053138",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639288097124530000/reb1/highres/8/1053138_1.jpg",
     "url": "https://midislandrealty.com/listing/2473-8th-ave-port-alberni-british-columbia-v9y-2l8-30454992/"
-  },
-  {
-    "address": "15 4935 Broughton St",
-    "city": "Port Alberni",
-    "price": 249000,
-    "priceText": "$249,000",
-    "beds": 3,
-    "baths": 1,
-    "sqft": 960,
-    "propertyType": "Single Family",
-    "mlsNumber": "1041985",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639186829392870000/reb1/highres/5/1041985_1.jpg",
-    "url": "https://midislandrealty.com/listing/15-4935-broughton-st-port-alberni-british-columbia-v9y-8g7-29985785/"
-  },
-  {
-    "address": "101 5535 Woodland Cres E",
-    "city": "Port Alberni",
-    "price": 475000,
-    "priceText": "$475,000",
-    "beds": 3,
-    "baths": 3,
-    "sqft": 1372,
-    "propertyType": "Single Family",
-    "mlsNumber": "1029359",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639246631308900000/reb1/highres/9/1029359_1.jpg",
-    "url": "https://midislandrealty.com/listing/101-5535-woodland-cres-e-port-alberni-british-columbia-v9y-8e6-29536402/"
-  },
-  {
-    "address": "104 5535 Woodland Cres E",
-    "city": "Port Alberni",
-    "price": 435000,
-    "priceText": "$435,000",
-    "beds": 3,
-    "baths": 3,
-    "sqft": 1372,
-    "propertyType": "Single Family",
-    "mlsNumber": "1029368",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639250086973970000/reb1/highres/8/1029368_1.jpg",
-    "url": "https://midislandrealty.com/listing/104-5535-woodland-cres-e-port-alberni-british-columbia-v9y-8e6-29536401/"
-  },
-  {
-    "address": "3039 5th Ave",
-    "city": "Port Alberni",
-    "price": 499000,
-    "priceText": "$499,000",
-    "beds": 4,
-    "baths": 4,
-    "sqft": 2307,
-    "propertyType": "Single Family",
-    "mlsNumber": "1028663",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639257796715600000/reb1/highres/3/1028663_1.jpg",
-    "url": "https://midislandrealty.com/listing/3039-5th-ave-port-alberni-british-columbia-v9y-2e4-29492723/"
-  },
-  {
-    "address": "108 5535 Woodland Cres E",
-    "city": "Port Alberni",
-    "price": 460000,
-    "priceText": "$460,000",
-    "beds": 3,
-    "baths": 3,
-    "sqft": 1372,
-    "propertyType": "Single Family",
-    "mlsNumber": "1029429",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639201714445930000/reb1/highres/9/1029429_1.jpg",
-    "url": "https://midislandrealty.com/listing/108-5535-woodland-cres-e-port-alberni-british-columbia-v9y-8e6-29536399/"
   },
   {
     "address": "10 5450 Tomswood Rd",
@@ -629,19 +1062,6 @@
     "url": "https://midislandrealty.com/listing/1257-lynn-rd-tofino-british-columbia-v0r-2z0-29565520/"
   },
   {
-    "address": "7251 Thompson Rd",
-    "city": "Port Alberni",
-    "price": 929900,
-    "priceText": "$929,900",
-    "beds": 4,
-    "baths": 2,
-    "sqft": 2629,
-    "propertyType": "Single Family",
-    "mlsNumber": "1052307",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639280872829800000/reb1/highres/7/1052307_1.jpg",
-    "url": "https://midislandrealty.com/listing/7251-thompson-rd-port-alberni-british-columbia-v9y-8m3-30421874/"
-  },
-  {
     "address": "4581 Wellington Ave",
     "city": "Port Alberni",
     "price": 649000,
@@ -653,19 +1073,6 @@
     "mlsNumber": "1047115",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639226549704430000/reb1/highres/5/1047115_1.jpg",
     "url": "https://midislandrealty.com/listing/4581-wellington-ave-port-alberni-british-columbia-v9y-7l4-30169016/"
-  },
-  {
-    "address": "5335 Ian Ave",
-    "city": "Port Alberni",
-    "price": 599000,
-    "priceText": "$599,000",
-    "beds": 3,
-    "baths": 1,
-    "sqft": 1597,
-    "propertyType": "Single Family",
-    "mlsNumber": "1041424",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639240774726300000/reb1/highres/4/1041424_1.jpg",
-    "url": "https://midislandrealty.com/listing/5335-ian-ave-port-alberni-british-columbia-v9y-6v9-29948600/"
   },
   {
     "address": "3180 7th Ave",
@@ -705,19 +1112,6 @@
     "mlsNumber": "1054010",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639296640804470000/reb1/highres/0/1054010_1.jpg",
     "url": "https://midislandrealty.com/listing/516-berg-rd-gabriola-island-british-columbia-v0r-1x2-30491681/"
-  },
-  {
-    "address": "3129 10th Ave",
-    "city": "Port Alberni",
-    "price": 559000,
-    "priceText": "$559,000",
-    "beds": 4,
-    "baths": 3,
-    "sqft": 1802,
-    "propertyType": "Single Family",
-    "mlsNumber": "1029339",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639100357470500000/reb1/highres/9/1029339_1.jpg",
-    "url": "https://midislandrealty.com/listing/3129-10th-ave-port-alberni-british-columbia-v9y-4v8-29513611/"
   },
   {
     "address": "3932 4th Ave",
@@ -795,19 +1189,6 @@
     "url": "https://midislandrealty.com/listing/1173-seventh-ave-ucluelet-british-columbia-v0r-3a0-30290331/"
   },
   {
-    "address": "202 255 Hirst Ave W",
-    "city": "Parksville",
-    "price": 389900,
-    "priceText": "$389,900",
-    "beds": 2,
-    "baths": 1,
-    "sqft": 868,
-    "propertyType": "Single Family",
-    "mlsNumber": "1051646",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639268398983200000/reb1/highres/6/1051646_1.jpg",
-    "url": "https://midislandrealty.com/listing/202-255-hirst-ave-w-parksville-british-columbia-v9p-1p5-30368342/"
-  },
-  {
     "address": "113 5700 Pierce Rd",
     "city": "Port Alberni",
     "price": 449000,
@@ -880,19 +1261,6 @@
     "url": "https://midislandrealty.com/listing/338-pacific-cres-ucluelet-british-columbia-v0r-3a0-28683277/"
   },
   {
-    "address": "304 5170 Angus St",
-    "city": "Port Alberni",
-    "price": 249000,
-    "priceText": "$249,000",
-    "beds": 1,
-    "baths": 1,
-    "sqft": 726,
-    "propertyType": "Single Family",
-    "mlsNumber": "1051998",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639274117239270000/reb1/highres/8/1051998_1.jpg",
-    "url": "https://midislandrealty.com/listing/304-5170-angus-st-port-alberni-british-columbia-v9y-8e7-30392279/"
-  },
-  {
     "address": "603 Pfeiffer Cres",
     "city": "Tofino",
     "price": 669000,
@@ -901,19 +1269,6 @@
     "mlsNumber": "1032700",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639293904416130000/reb1/highres/0/1032700_1.jpg",
     "url": "https://midislandrealty.com/listing/603-pfeiffer-cres-tofino-british-columbia-v0r-2z0-29641664/"
-  },
-  {
-    "address": "535 Gibson St",
-    "city": "Tofino",
-    "price": 1799000,
-    "priceText": "$1,799,000",
-    "beds": 5,
-    "baths": 3,
-    "sqft": 2741,
-    "propertyType": "Single Family",
-    "mlsNumber": "1049621",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639271062603930000/reb1/highres/1/1049621_1.jpg",
-    "url": "https://midislandrealty.com/listing/535-gibson-st-tofino-british-columbia-v0r-2z0-30384115/"
   },
   {
     "address": "1033 Seventh Ave",
@@ -927,18 +1282,6 @@
     "mlsNumber": "1041671",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639293191711900000/reb1/highres/1/1041671_1.jpg",
     "url": "https://midislandrealty.com/listing/1033-seventh-ave-ucluelet-british-columbia-v0r-3a0-29986350/"
-  },
-  {
-    "address": "4 1024 Tyee Terr",
-    "city": "Ucluelet",
-    "price": 469000,
-    "priceText": "$469,000",
-    "baths": 1,
-    "sqft": 516,
-    "propertyType": "Single Family",
-    "mlsNumber": "1053593",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639292344709900000/reb1/highres/3/1053593_1.jpg",
-    "url": "https://midislandrealty.com/listing/4-1024-tyee-terr-ucluelet-british-columbia-v0r-3a0-30470003/"
   },
   {
     "address": "2295 Anderson Ave",
@@ -1043,19 +1386,6 @@
     "url": "https://midislandrealty.com/listing/212-albion-cres-ucluelet-british-columbia-v0r-3a0-29441576/"
   },
   {
-    "address": "607 Pfeiffer Cres",
-    "city": "Tofino",
-    "price": 1798000,
-    "priceText": "$1,798,000",
-    "beds": 6,
-    "baths": 5,
-    "sqft": 3453,
-    "propertyType": "Single Family",
-    "mlsNumber": "1047275",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639262015809900000/reb1/highres/5/1047275_1.jpg",
-    "url": "https://midislandrealty.com/listing/607-pfeiffer-cres-tofino-british-columbia-v0r-2z0-30185869/"
-  },
-  {
     "address": "9 6072 Grandview Rd",
     "city": "Port Alberni",
     "price": 2500,
@@ -1097,19 +1427,6 @@
     "mlsNumber": "1052026",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639282948647930000/reb1/highres/6/1052026_1.jpg",
     "url": "https://midislandrealty.com/listing/a-3553-third-ave-port-alberni-british-columbia-v9y-4e6-30388298/"
-  },
-  {
-    "address": "6 590 Marine Dr",
-    "city": "Ucluelet",
-    "price": 779000,
-    "priceText": "$779,000",
-    "beds": 2,
-    "baths": 2,
-    "sqft": 1095,
-    "propertyType": "Single Family",
-    "mlsNumber": "1047165",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639247573100830000/reb1/highres/5/1047165_1.jpg",
-    "url": "https://midislandrealty.com/listing/6-590-marine-dr-ucluelet-british-columbia-v0r-3a0-30269763/"
   },
   {
     "address": "A 4850 Beaver Creek Rd",
@@ -1192,19 +1509,6 @@
     "mlsNumber": "1052302",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639280153296570000/reb1/highres/2/1052302_1.jpg",
     "url": "https://midislandrealty.com/listing/340-tonquin-park-rd-tofino-british-columbia-v0r-2z0-30418968/"
-  },
-  {
-    "address": "2876 12th Ave",
-    "city": "Port Alberni",
-    "price": 270000,
-    "priceText": "$270,000",
-    "beds": 4,
-    "baths": 2,
-    "sqft": 2005,
-    "propertyType": "Single Family",
-    "mlsNumber": "1049834",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639251605059130000/reb1/highres/4/1049834_1.jpg",
-    "url": "https://midislandrealty.com/listing/2876-12th-ave-port-alberni-british-columbia-v9y-2t4-30287319/"
   },
   {
     "address": "5550 Cherry Creek Rd",
@@ -1315,19 +1619,6 @@
     "url": "https://midislandrealty.com/listing/s3-10324-lakeshore-rd-port-alberni-british-columbia-v9y-8z6-30050808/"
   },
   {
-    "address": "315 596 Marine Dr",
-    "city": "Ucluelet",
-    "price": 589000,
-    "priceText": "$589,000",
-    "beds": 1,
-    "baths": 1,
-    "sqft": 828,
-    "propertyType": "Single Family",
-    "mlsNumber": "1050466",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639271693082570000/reb1/highres/6/1050466_1.jpg",
-    "url": "https://midislandrealty.com/listing/315-596-marine-dr-ucluelet-british-columbia-v0r-3a0-30388934/"
-  },
-  {
     "address": "8253 Dickson Dr",
     "city": "Port Alberni",
     "price": 1930000,
@@ -1411,19 +1702,6 @@
     "mlsNumber": "1051652",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639268435118630000/reb1/highres/2/1051652_1.jpg",
     "url": "https://midislandrealty.com/listing/1098-sixth-ave-ucluelet-british-columbia-v0r-3a0-30368400/"
-  },
-  {
-    "address": "3962 Bruce St",
-    "city": "Port Alberni",
-    "price": 599000,
-    "priceText": "$599,000",
-    "beds": 4,
-    "baths": 2,
-    "sqft": 1855,
-    "propertyType": "Single Family",
-    "mlsNumber": "1051510",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639268225086130000/reb1/highres/0/1051510_1.jpg",
-    "url": "https://midislandrealty.com/listing/3962-bruce-st-port-alberni-british-columbia-v9y-1j4-30367570/"
   },
   {
     "address": "1032 Shore Pine Dr",
@@ -1515,17 +1793,6 @@
     "url": "https://midislandrealty.com/listing/10089-blower-rd-port-alberni-british-columbia-v9y-9b2-29543045/"
   },
   {
-    "address": "277 Boardwalk Blvd",
-    "city": "Ucluelet",
-    "price": 1948000,
-    "priceText": "$1,948,000",
-    "sqft": 2131,
-    "propertyType": "Single Family",
-    "mlsNumber": "1002937",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638883620089530000/reb1/highres/7/1002937_1.jpg",
-    "url": "https://midislandrealty.com/listing/277-boardwalk-blvd-ucluelet-british-columbia-v0r-3a0-28447245/"
-  },
-  {
     "address": "1294 Lynn Rd",
     "city": "Tofino",
     "price": 2499000,
@@ -1552,19 +1819,6 @@
     "url": "https://midislandrealty.com/listing/1708-rainforest-lane-ucluelet-british-columbia-v0r-3a0-29201253/"
   },
   {
-    "address": "828 Odyssey Lane",
-    "city": "Ucluelet",
-    "price": 15900000,
-    "priceText": "$15,900,000",
-    "beds": 10,
-    "baths": 13,
-    "sqft": 9557,
-    "propertyType": "Single Family",
-    "mlsNumber": "1025056",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639059299332830000/reb1/highres/6/1025056_1.jpg",
-    "url": "https://midislandrealty.com/listing/828-odyssey-lane-ucluelet-british-columbia-v0r-3a0-29332025/"
-  },
-  {
     "address": "103 5535 Woodland Cres E",
     "city": "Port Alberni",
     "price": 460000,
@@ -1576,19 +1830,6 @@
     "mlsNumber": "1029482",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639250087138700000/reb1/highres/2/1029482_1.jpg",
     "url": "https://midislandrealty.com/listing/103-5535-woodland-cres-e-port-alberni-british-columbia-v9y-8e6-29536433/"
-  },
-  {
-    "address": "110 5535 Woodland Cres E",
-    "city": "Port Alberni",
-    "price": 435000,
-    "priceText": "$435,000",
-    "beds": 3,
-    "baths": 3,
-    "sqft": 1372,
-    "propertyType": "Single Family",
-    "mlsNumber": "1029466",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639201714791100000/reb1/highres/6/1029466_1.jpg",
-    "url": "https://midislandrealty.com/listing/110-5535-woodland-cres-e-port-alberni-british-columbia-v9y-8e6-29536398/"
   },
   {
     "address": "105 5535 Woodland Cres E",
@@ -1615,18 +1856,6 @@
     "mlsNumber": "1029484",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639219726698330000/reb1/highres/4/1029484_1.jpg",
     "url": "https://midislandrealty.com/listing/107-5535-woodland-cres-e-port-alberni-british-columbia-v9y-8e6-29536431/"
-  },
-  {
-    "address": "23 1039 Tyee Terr",
-    "city": "Ucluelet",
-    "price": 515000,
-    "priceText": "$515,000",
-    "baths": 1,
-    "sqft": 454,
-    "propertyType": "Single Family",
-    "mlsNumber": "1029590",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639096997476970000/reb1/highres/0/1029590_1.jpg",
-    "url": "https://midislandrealty.com/listing/23-1039-tyee-terr-ucluelet-british-columbia-v0r-3a0-29499932/"
   },
   {
     "address": "5292 Margaret St",
@@ -1679,19 +1908,6 @@
     "mlsNumber": "1041001",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639177403797330000/reb1/highres/1/1041001_1.jpg",
     "url": "https://midislandrealty.com/listing/2-2623-5th-ave-port-alberni-british-columbia-v9y-2g2-29938100/"
-  },
-  {
-    "address": "7874 Beaver Creek Rd",
-    "city": "Port Alberni",
-    "price": 549900,
-    "priceText": "$549,900",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 2104,
-    "propertyType": "Single Family",
-    "mlsNumber": "1041384",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639179149752870000/reb1/highres/4/1041384_1.jpg",
-    "url": "https://midislandrealty.com/listing/7874-beaver-creek-rd-port-alberni-british-columbia-v9y-8n3-29948929/"
   },
   {
     "address": "5526 Grandview Rd",
@@ -1770,32 +1986,6 @@
     "mlsNumber": "1048465",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639239496994270000/reb1/highres/5/1048465_1.jpg",
     "url": "https://midislandrealty.com/listing/4463-arrowsmith-rd-port-alberni-british-columbia-v9y-5p4-30225315/"
-  },
-  {
-    "address": "6537 Fayette Rd",
-    "city": "Port Alberni",
-    "price": 1299000,
-    "priceText": "$1,299,000",
-    "beds": 3,
-    "baths": 4,
-    "sqft": 2662,
-    "propertyType": "Single Family",
-    "mlsNumber": "1048506",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639240349013600000/reb1/highres/6/1048506_1.jpg",
-    "url": "https://midislandrealty.com/listing/6537-fayette-rd-port-alberni-british-columbia-v9y-8k3-30230278/"
-  },
-  {
-    "address": "6038 Kirkpatrick Rd",
-    "city": "Port Alberni",
-    "price": 1399000,
-    "priceText": "$1,399,000",
-    "beds": 4,
-    "baths": 3,
-    "sqft": 2117,
-    "propertyType": "Single Family",
-    "mlsNumber": "1048592",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639241249033470000/reb1/highres/2/1048592_1.jpg",
-    "url": "https://midislandrealty.com/listing/6038-kirkpatrick-rd-port-alberni-british-columbia-v9y-8x4-30235918/"
   },
   {
     "address": "3121 11th Ave",
@@ -1950,19 +2140,6 @@
     "url": "https://midislandrealty.com/listing/106-545-marine-dr-ucluelet-british-columbia-v0r-3a0-30238478/"
   },
   {
-    "address": "106 368 Main St",
-    "city": "Tofino",
-    "price": 775000,
-    "priceText": "$775,000",
-    "beds": 2,
-    "baths": 2,
-    "sqft": 1160,
-    "propertyType": "Single Family",
-    "mlsNumber": "1040274",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639181560882330000/reb1/highres/4/1040274_1.jpg",
-    "url": "https://midislandrealty.com/listing/106-368-main-st-tofino-british-columbia-v0r-2z0-29907050/"
-  },
-  {
     "address": "Sl2 Kvarno Island",
     "city": "Ucluelet",
     "price": 439000,
@@ -1981,16 +2158,6 @@
     "mlsNumber": "1039894",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639167743962000000/reb1/highres/4/1039894_1.jpg",
     "url": "https://midislandrealty.com/listing/4425-gertrude-st-port-alberni-british-columbia-v9y-6j7-29888720/"
-  },
-  {
-    "address": "885 Moser Pl",
-    "city": "Tofino",
-    "price": 5900000,
-    "priceText": "$5,900,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "1043879",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639233533000300000/reb1/highres/9/1043879_1.jpg",
-    "url": "https://midislandrealty.com/listing/885-moser-pl-tofino-british-columbia-v0r-2z0-30171329/"
   },
   {
     "address": "356-360 Main St",
@@ -2101,16 +2268,6 @@
     "url": "https://midislandrealty.com/listing/424-596-marine-dr-ucluelet-british-columbia-v0r-3a0-30136596/"
   },
   {
-    "address": "261 Cedar St",
-    "city": "Tofino",
-    "price": 1144000,
-    "priceText": "$1,144,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "1046466",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639218346902000000/reb1/highres/6/1046466_1.jpg",
-    "url": "https://midislandrealty.com/listing/261-cedar-st-tofino-british-columbia-v0r-2z0-30133367/"
-  },
-  {
     "address": "851 Lorne White Pl",
     "city": "Ucluelet",
     "price": 295000,
@@ -2214,42 +2371,6 @@
     "url": "https://midislandrealty.com/listing/3570-carriere-rd-port-alberni-british-columbia-v9y-7m4-30003424/"
   },
   {
-    "address": "203 515 Marine Dr",
-    "city": "Ucluelet",
-    "price": 1100000,
-    "priceText": "$1,100,000",
-    "beds": 2,
-    "baths": 2,
-    "sqft": 1600,
-    "propertyType": "Single Family",
-    "mlsNumber": "1040660",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639187009714300000/reb1/highres/0/1040660_1.jpg",
-    "url": "https://midislandrealty.com/listing/203-515-marine-dr-ucluelet-british-columbia-v0r-3a0-29916741/"
-  },
-  {
-    "address": "5 1028 Tyee Terr",
-    "city": "Ucluelet",
-    "price": 499000,
-    "priceText": "$499,000",
-    "beds": 1,
-    "baths": 1,
-    "sqft": 546,
-    "propertyType": "Single Family",
-    "mlsNumber": "1039057",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639163663496730000/reb1/highres/7/1039057_1.jpg",
-    "url": "https://midislandrealty.com/listing/5-1028-tyee-terr-ucluelet-british-columbia-v0r-3a0-29842048/"
-  },
-  {
-    "address": "Lot 104 Shore Pine Dr",
-    "city": "Ucluelet",
-    "price": 349000,
-    "priceText": "$349,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991678",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638773045207900000/reb1/highres/8/991678_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-104-shore-pine-dr-ucluelet-british-columbia-v0r-3a0-28009895/"
-  },
-  {
     "address": "1073 Fifth Ave",
     "city": "Ucluelet",
     "price": 375000,
@@ -2273,16 +2394,6 @@
     "url": "https://midislandrealty.com/listing/607-1971-harbour-dr-ucluelet-british-columbia-v0r-3a0-29858058/"
   },
   {
-    "address": "277 Boardwalk Blvd",
-    "city": "Ucluelet",
-    "price": 1948000,
-    "priceText": "$1,948,000",
-    "propertyType": "Other",
-    "mlsNumber": "989815",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638767100897830000/reb1/highres/5/989815_1.jpg",
-    "url": "https://midislandrealty.com/listing/277-boardwalk-blvd-ucluelet-british-columbia-v0r-3a0-27980738/"
-  },
-  {
     "address": "55 Useless Inlet",
     "city": "Port Alberni",
     "price": 250000,
@@ -2296,219 +2407,6 @@
     "url": "https://midislandrealty.com/listing/55-useless-inlet-port-alberni-british-columbia-v0r-2b0-28547471/"
   },
   {
-    "address": "507 1971 Harbour Dr",
-    "city": "Ucluelet",
-    "price": 395000,
-    "priceText": "$395,000",
-    "beds": 1,
-    "baths": 1,
-    "sqft": 680,
-    "propertyType": "Single Family",
-    "mlsNumber": "1032485",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639124819434730000/reb1/highres/5/1032485_1.jpg",
-    "url": "https://midislandrealty.com/listing/507-1971-harbour-dr-ucluelet-british-columbia-v0r-3a0-29643910/"
-  },
-  {
-    "address": "Lot 74 Forbes Rd",
-    "city": "Ucluelet",
-    "price": 349000,
-    "priceText": "$349,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991420",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772944161230000/reb1/highres/0/991420_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-74-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008394/"
-  },
-  {
-    "address": "Lot 76 Forbes Rd",
-    "city": "Ucluelet",
-    "price": 449000,
-    "priceText": "$449,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991497",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772944493800000/reb1/highres/7/991497_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-76-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008392/"
-  },
-  {
-    "address": "Lot 75 Forbes Rd",
-    "city": "Ucluelet",
-    "price": 449000,
-    "priceText": "$449,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991493",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772944173700000/reb1/highres/3/991493_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-75-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008393/"
-  },
-  {
-    "address": "Lot 77 Forbes Rd",
-    "city": "Ucluelet",
-    "price": 449000,
-    "priceText": "$449,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991503",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772944566600000/reb1/highres/3/991503_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-77-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008391/"
-  },
-  {
-    "address": "Lot 81 Shore Pine Dr",
-    "city": "Ucluelet",
-    "price": 399000,
-    "priceText": "$399,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991514",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955196700000/reb1/highres/4/991514_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-81-shore-pine-dr-ucluelet-british-columbia-v0r-3a0-28008708/"
-  },
-  {
-    "address": "Lot 78 Forbes Rd",
-    "city": "Ucluelet",
-    "price": 449000,
-    "priceText": "$449,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991508",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955200070000/reb1/highres/8/991508_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-78-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008711/"
-  },
-  {
-    "address": "Lot 82 Shore Pine Dr",
-    "city": "Ucluelet",
-    "price": 499000,
-    "priceText": "$499,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991519",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955195030000/reb1/highres/9/991519_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-82-shore-pine-dr-ucluelet-british-columbia-v0r-3a0-28008707/"
-  },
-  {
-    "address": "Lot 80 Forbes Rd",
-    "city": "Ucluelet",
-    "price": 299000,
-    "priceText": "$299,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991512",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955198470000/reb1/highres/2/991512_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-80-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008709/"
-  },
-  {
-    "address": "Lot 79 Forbes Rd",
-    "city": "Ucluelet",
-    "price": 499000,
-    "priceText": "$499,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991510",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955199430000/reb1/highres/0/991510_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-79-forbes-rd-ucluelet-british-columbia-v0r-3a0-28008710/"
-  },
-  {
-    "address": "Lot 95 Sitka Pl",
-    "city": "Ucluelet",
-    "price": 299000,
-    "priceText": "$299,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991627",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772967570500000/reb1/highres/7/991627_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-95-sitka-pl-ucluelet-british-columbia-v0r-3a0-28008840/"
-  },
-  {
-    "address": "Lot 94 Sitka Pl",
-    "city": "Ucluelet",
-    "price": 299000,
-    "priceText": "$299,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991624",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772967433770000/reb1/highres/4/991624_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-94-sitka-pl-ucluelet-british-columbia-v0r-3a0-28008841/"
-  },
-  {
-    "address": "Lot 96 Sitka Pl",
-    "city": "Ucluelet",
-    "price": 299000,
-    "priceText": "$299,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991630",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772979378300000/reb1/highres/0/991630_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-96-sitka-pl-ucluelet-british-columbia-v0r-3a0-28008975/"
-  },
-  {
-    "address": "Lot 97 Marine Dr",
-    "city": "Ucluelet",
-    "price": 449000,
-    "priceText": "$449,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991652",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638773003226800000/reb1/highres/2/991652_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-97-marine-dr-ucluelet-british-columbia-v0r-3a0-28009268/"
-  },
-  {
-    "address": "Lot 98 Marine Dr",
-    "city": "Ucluelet",
-    "price": 479000,
-    "priceText": "$479,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991656",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638773010263330000/reb1/highres/6/991656_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-98-marine-dr-ucluelet-british-columbia-v0r-3a0-28009334/"
-  },
-  {
-    "address": "Lot 100 Sitka Pl",
-    "city": "Ucluelet",
-    "price": 599000,
-    "priceText": "$599,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991667",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638773021881030000/reb1/highres/7/991667_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-100-sitka-pl-ucluelet-british-columbia-v0r-3a0-28009498/"
-  },
-  {
-    "address": "Lot 99 Sitka Pl",
-    "city": "Ucluelet",
-    "price": 599000,
-    "priceText": "$599,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991663",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638773021885030000/reb1/highres/3/991663_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-99-sitka-pl-ucluelet-british-columbia-v0r-3a0-28009499/"
-  },
-  {
-    "address": "Lot 101 Sitka Pl",
-    "city": "Ucluelet",
-    "price": 649000,
-    "priceText": "$649,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991669",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638773021885170000/reb1/highres/9/991669_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-101-sitka-pl-ucluelet-british-columbia-v0r-3a0-28009497/"
-  },
-  {
-    "address": "Lot 102 Sitka Pl",
-    "city": "Ucluelet",
-    "price": 649000,
-    "priceText": "$649,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991671",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638773021999770000/reb1/highres/1/991671_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-102-sitka-pl-ucluelet-british-columbia-v0r-3a0-28009496/"
-  },
-  {
-    "address": "Lot 103 Shore Pine Dr",
-    "city": "Ucluelet",
-    "price": 349000,
-    "priceText": "$349,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991674",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638773021999800000/reb1/highres/4/991674_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-103-shore-pine-dr-ucluelet-british-columbia-v0r-3a0-28009494/"
-  },
-  {
-    "address": "Lot 105 Sitka Pl",
-    "city": "Ucluelet",
-    "price": 349000,
-    "priceText": "$349,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991683",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638773046143430000/reb1/highres/3/991683_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-105-sitka-pl-ucluelet-british-columbia-v0r-3a0-28009893/"
-  },
-  {
     "address": "4824 Bute St",
     "city": "Port Alberni",
     "price": 1950000,
@@ -2517,16 +2415,6 @@
     "mlsNumber": "1023953",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639046945171030000/reb1/highres/3/1023953_1.jpg",
     "url": "https://midislandrealty.com/listing/4824-bute-st-port-alberni-british-columbia-v9y-3m4-29281082/"
-  },
-  {
-    "address": "Lot 89 Shore Pine Dr",
-    "city": "Ucluelet",
-    "price": 329000,
-    "priceText": "$329,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "991582",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS638772955187830000/reb1/highres/2/991582_1.jpg",
-    "url": "https://midislandrealty.com/listing/lot-89-shore-pine-dr-ucluelet-british-columbia-v0r-3a0-28008699/"
   },
   {
     "address": "300 Main St",
