@@ -1,5 +1,258 @@
 [
   {
+    "address": "3151 4th Ave",
+    "city": "Port Alberni",
+    "price": 525000,
+    "priceText": "$525,000",
+    "beds": 5,
+    "baths": 2,
+    "sqft": 2000,
+    "propertyType": "Single Family",
+    "mlsNumber": "1054363",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639307117266630000/reb1/highres/3/1054363_1.jpg",
+    "url": "https://midislandrealty.com/listing/3151-4th-ave-port-alberni-british-columbia-v9y-4g4-30530857/"
+  },
+  {
+    "address": "6131 Drinkwater Rd",
+    "city": "Port Alberni",
+    "price": 729900,
+    "priceText": "$729,900",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2150,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055779",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330408899830000/reb1/highres/9/1055779_1.jpg",
+    "url": "https://midislandrealty.com/listing/6131-drinkwater-rd-port-alberni-british-columbia-v9y-8w6-30600153/"
+  },
+  {
+    "address": "4160 Steede Ave",
+    "city": "Port Alberni",
+    "price": 779000,
+    "priceText": "$779,000",
+    "beds": 6,
+    "baths": 5,
+    "sqft": 3588,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055345",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639331057675070000/reb1/highres/5/1055345_1.jpg",
+    "url": "https://midislandrealty.com/listing/4160-steede-ave-port-alberni-british-columbia-v9y-8b6-30580792/"
+  },
+  {
+    "address": "303 368 Main St",
+    "city": "Tofino",
+    "price": 1083000,
+    "priceText": "$1,083,000",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1194,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055134",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639329400643070000/reb1/highres/4/1055134_1.jpg",
+    "url": "https://midislandrealty.com/listing/303-368-main-st-tofino-british-columbia-v0r-2z0-30596422/"
+  },
+  {
+    "address": "3009 11th Ave",
+    "city": "Port Alberni",
+    "price": 540000,
+    "priceText": "$540,000",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2048,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055044",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639316356961900000/reb1/highres/4/1055044_1.jpg",
+    "url": "https://midislandrealty.com/listing/3009-11th-ave-port-alberni-british-columbia-v9y-2r1-30556855/"
+  },
+  {
+    "address": "1073 Fifth Ave",
+    "city": "Ucluelet",
+    "price": 369000,
+    "priceText": "$369,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1040598",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639172213589370000/reb1/highres/8/1040598_1.jpg",
+    "url": "https://midislandrealty.com/listing/1073-fifth-ave-ucluelet-british-columbia-v0r-3a0-29911860/"
+  },
+  {
+    "address": "2202 596 Marine Dr",
+    "city": "Ucluelet",
+    "price": 298000,
+    "priceText": "$298,000",
+    "baths": 1,
+    "sqft": 507,
+    "propertyType": "Single Family",
+    "mlsNumber": "1042662",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639191101055000000/reb1/highres/2/1042662_1.jpg",
+    "url": "https://midislandrealty.com/listing/2202-596-marine-dr-ucluelet-british-columbia-v0r-3a0-30005358/"
+  },
+  {
+    "address": "8 731 Marine Dr",
+    "city": "Ucluelet",
+    "price": 325000,
+    "priceText": "$325,000",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 700,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055678",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330396892970000/reb1/highres/8/1055678_1.jpg",
+    "url": "https://midislandrealty.com/listing/8-731-marine-dr-ucluelet-british-columbia-v0r-3a0-30600087/"
+  },
+  {
+    "address": "Lt 5 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 459000,
+    "priceText": "$459,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055719",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390911700000/reb1/highres/9/1055719_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-5-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600067/"
+  },
+  {
+    "address": "Lt 8 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 449000,
+    "priceText": "$449,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055734",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390910270000/reb1/highres/4/1055734_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-8-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600064/"
+  },
+  {
+    "address": "Lt 7 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 545000,
+    "priceText": "$545,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055721",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390910800000/reb1/highres/1/1055721_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-7-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600065/"
+  },
+  {
+    "address": "Lt 1 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 428000,
+    "priceText": "$428,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055712",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390913670000/reb1/highres/2/1055712_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-1-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600071/"
+  },
+  {
+    "address": "Lt 4 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 428000,
+    "priceText": "$428,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055718",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390912130000/reb1/highres/8/1055718_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-4-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600068/"
+  },
+  {
+    "address": "Lt 3 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 428000,
+    "priceText": "$428,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055717",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390912600000/reb1/highres/7/1055717_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-3-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600069/"
+  },
+  {
+    "address": "Lt 2 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 428000,
+    "priceText": "$428,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055716",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390913030000/reb1/highres/6/1055716_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-2-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600070/"
+  },
+  {
+    "address": "Lt 6 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 612000,
+    "priceText": "$612,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055720",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390911230000/reb1/highres/0/1055720_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-6-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600066/"
+  },
+  {
+    "address": "Lt 12 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 428000,
+    "priceText": "$428,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055738",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390908530000/reb1/highres/8/1055738_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-12-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600060/"
+  },
+  {
+    "address": "Lt 13 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 428000,
+    "priceText": "$428,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055739",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390908000000/reb1/highres/9/1055739_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-13-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600059/"
+  },
+  {
+    "address": "Lt 11 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 428000,
+    "priceText": "$428,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055737",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390908970000/reb1/highres/7/1055737_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-11-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600061/"
+  },
+  {
+    "address": "Lt 10 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 428000,
+    "priceText": "$428,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055736",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390909400000/reb1/highres/6/1055736_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-10-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600062/"
+  },
+  {
+    "address": "Lt 9 South Bamfield Rd",
+    "city": "Bamfield",
+    "price": 428000,
+    "priceText": "$428,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055735",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639330390909870000/reb1/highres/5/1055735_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-9-south-bamfield-rd-bamfield-british-columbia-v0r-1b0-30600063/"
+  },
+  {
+    "address": "507 1971 Harbour Dr",
+    "city": "Ucluelet",
+    "price": 375000,
+    "priceText": "$375,000",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 680,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055631",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639328735018370000/reb1/highres/1/1055631_1.jpg",
+    "url": "https://midislandrealty.com/listing/507-1971-harbour-dr-ucluelet-british-columbia-v0r-3a0-30595202/"
+  },
+  {
+    "address": "Lt 23 & 24 Boardwalk Blvd",
+    "city": "Ucluelet",
+    "price": 599000,
+    "priceText": "$599,000",
+    "propertyType": "Vacant Land",
+    "mlsNumber": "1055527",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639328518892030000/reb1/highres/7/1055527_1.jpg",
+    "url": "https://midislandrealty.com/listing/lt-23-24-boardwalk-blvd-ucluelet-british-columbia-v0r-3a0-30594021/"
+  },
+  {
     "address": "535 Gibson St",
     "city": "Tofino",
     "price": 1799000,
@@ -433,19 +686,6 @@
     "url": "https://midislandrealty.com/listing/5211-compton-rd-port-alberni-british-columbia-v9y-7b5-30583124/"
   },
   {
-    "address": "4160 Steede Ave",
-    "city": "Port Alberni",
-    "price": 779000,
-    "priceText": "$779,000",
-    "beds": 6,
-    "baths": 5,
-    "sqft": 3588,
-    "propertyType": "Single Family",
-    "mlsNumber": "1055345",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639323341008230000/reb1/highres/5/1055345_1.jpg",
-    "url": "https://midislandrealty.com/listing/4160-steede-ave-port-alberni-british-columbia-v9y-8b6-30580792/"
-  },
-  {
     "address": "3713 Haslam Rd",
     "city": "Port Alberni",
     "price": 509000,
@@ -589,19 +829,6 @@
     "url": "https://midislandrealty.com/listing/607-pfeiffer-cres-tofino-british-columbia-v0r-2z0-30185869/"
   },
   {
-    "address": "3009 11th Ave",
-    "city": "Port Alberni",
-    "price": 540000,
-    "priceText": "$540,000",
-    "beds": 3,
-    "baths": 2,
-    "sqft": 2048,
-    "propertyType": "Single Family",
-    "mlsNumber": "1055044",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639316356961900000/reb1/highres/4/1055044_1.jpg",
-    "url": "https://midislandrealty.com/listing/3009-11th-ave-port-alberni-british-columbia-v9y-2r1-30556855/"
-  },
-  {
     "address": "828 Odyssey Lane",
     "city": "Ucluelet",
     "price": 14900000,
@@ -641,19 +868,6 @@
     "url": "https://midislandrealty.com/listing/304-5170-angus-st-port-alberni-british-columbia-v9y-8e7-30392279/"
   },
   {
-    "address": "3129 10th Ave",
-    "city": "Port Alberni",
-    "price": 559000,
-    "priceText": "$559,000",
-    "beds": 4,
-    "baths": 3,
-    "sqft": 1802,
-    "propertyType": "Single Family",
-    "mlsNumber": "1029339",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639100357470500000/reb1/highres/9/1029339_1.jpg",
-    "url": "https://midislandrealty.com/listing/3129-10th-ave-port-alberni-british-columbia-v9y-4v8-29513611/"
-  },
-  {
     "address": "948 Hardy Pl",
     "city": "Tofino",
     "price": 599000,
@@ -675,19 +889,6 @@
     "mlsNumber": "1050485",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639297468495400000/reb1/highres/5/1050485_1.jpg",
     "url": "https://midislandrealty.com/listing/3615-lyall-point-cres-port-alberni-british-columbia-v9y-0a2-30332144/"
-  },
-  {
-    "address": "3151 4th Ave",
-    "city": "Port Alberni",
-    "price": 525000,
-    "priceText": "$525,000",
-    "beds": 5,
-    "baths": 2,
-    "sqft": 2000,
-    "propertyType": "Single Family",
-    "mlsNumber": "1054363",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639307117266630000/reb1/highres/3/1054363_1.jpg",
-    "url": "https://midislandrealty.com/listing/3151-4th-ave-port-alberni-british-columbia-v9y-4g4-30530857/"
   },
   {
     "address": "6155 Cherry Creek Rd",
@@ -972,19 +1173,6 @@
     "mlsNumber": "1054189",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639301963510470000/reb1/highres/9/1054189_1.jpg",
     "url": "https://midislandrealty.com/listing/201-596-marine-dr-ucluelet-british-columbia-v0r-3a0-30512874/"
-  },
-  {
-    "address": "16 911 Campbell St",
-    "city": "Tofino",
-    "price": 325000,
-    "priceText": "$325,000",
-    "beds": 2,
-    "baths": 1,
-    "sqft": 1191,
-    "propertyType": "Single Family",
-    "mlsNumber": "1040320",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639301218799400000/reb1/highres/0/1040320_1.jpg",
-    "url": "https://midislandrealty.com/listing/16-911-campbell-st-tofino-british-columbia-v0r-2z0-29907321/"
   },
   {
     "address": "3767 Michigan Rd",
@@ -1884,32 +2072,6 @@
     "url": "https://midislandrealty.com/listing/1251-rupert-rd-ucluelet-british-columbia-v0r-3a0-29879594/"
   },
   {
-    "address": "2615 5th Ave",
-    "city": "Port Alberni",
-    "price": 999900,
-    "priceText": "$999,900",
-    "beds": 6,
-    "baths": 6,
-    "sqft": 1735,
-    "propertyType": "Single Family",
-    "mlsNumber": "1041000",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639177403798970000/reb1/highres/0/1041000_1.jpg",
-    "url": "https://midislandrealty.com/listing/2615-5th-ave-port-alberni-british-columbia-v9y-2g2-29938101/"
-  },
-  {
-    "address": "2 2623 5th Ave",
-    "city": "Port Alberni",
-    "price": 514900,
-    "priceText": "$514,900",
-    "beds": 3,
-    "baths": 3,
-    "sqft": 1735,
-    "propertyType": "Single Family",
-    "mlsNumber": "1041001",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639177403797330000/reb1/highres/1/1041001_1.jpg",
-    "url": "https://midislandrealty.com/listing/2-2623-5th-ave-port-alberni-british-columbia-v9y-2g2-29938100/"
-  },
-  {
     "address": "5526 Grandview Rd",
     "city": "Port Alberni",
     "price": 2499000,
@@ -2349,18 +2511,6 @@
     "url": "https://midislandrealty.com/listing/lot-13-uplands-way-ucluelet-british-columbia-v0r-3a0-30039395/"
   },
   {
-    "address": "2202 596 Marine Dr",
-    "city": "Ucluelet",
-    "price": 298000,
-    "priceText": "$298,000",
-    "baths": 1,
-    "sqft": 507,
-    "propertyType": "Single Family",
-    "mlsNumber": "1042662",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639191101055000000/reb1/highres/2/1042662_1.jpg",
-    "url": "https://midislandrealty.com/listing/2202-596-marine-dr-ucluelet-british-columbia-v0r-3a0-30005358/"
-  },
-  {
     "address": "3570 Carriere Rd",
     "city": "Port Alberni",
     "price": 229900,
@@ -2369,16 +2519,6 @@
     "mlsNumber": "1042310",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639190633172330000/reb1/highres/0/1042310_1.jpg",
     "url": "https://midislandrealty.com/listing/3570-carriere-rd-port-alberni-british-columbia-v9y-7m4-30003424/"
-  },
-  {
-    "address": "1073 Fifth Ave",
-    "city": "Ucluelet",
-    "price": 375000,
-    "priceText": "$375,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "1040598",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639172213589370000/reb1/highres/8/1040598_1.jpg",
-    "url": "https://midislandrealty.com/listing/1073-fifth-ave-ucluelet-british-columbia-v0r-3a0-29911860/"
   },
   {
     "address": "607 1971 Harbour Dr",
