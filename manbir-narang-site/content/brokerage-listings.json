@@ -1,5 +1,28 @@
 [
   {
+    "address": "6131 Drinkwater Rd",
+    "city": "Port Alberni",
+    "price": 729900,
+    "priceText": "$729,900",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2150,
+    "propertyType": "Single Family",
+    "mlsNumber": "1055779",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639336222508170000/reb1/highres/9/1055779_1.jpg",
+    "url": "https://midislandrealty.com/listing/6131-drinkwater-rd-port-alberni-british-columbia-v9y-8w6-30600153/"
+  },
+  {
+    "address": "4425 Gertrude St",
+    "city": "Port Alberni",
+    "price": 459000,
+    "priceText": "$459,000",
+    "propertyType": "Office",
+    "mlsNumber": "1039894",
+    "photo": "https://ddfcdn.realtor.ca/listings/TS639167743962000000/reb1/highres/4/1039894_1.jpg",
+    "url": "https://midislandrealty.com/listing/4425-gertrude-st-port-alberni-british-columbia-v9y-6j7-29888720/"
+  },
+  {
     "address": "3151 4th Ave",
     "city": "Port Alberni",
     "price": 525000,
@@ -11,19 +34,6 @@
     "mlsNumber": "1054363",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639307117266630000/reb1/highres/3/1054363_1.jpg",
     "url": "https://midislandrealty.com/listing/3151-4th-ave-port-alberni-british-columbia-v9y-4g4-30530857/"
-  },
-  {
-    "address": "6131 Drinkwater Rd",
-    "city": "Port Alberni",
-    "price": 729900,
-    "priceText": "$729,900",
-    "beds": 4,
-    "baths": 3,
-    "sqft": 2150,
-    "propertyType": "Single Family",
-    "mlsNumber": "1055779",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639330408899830000/reb1/highres/9/1055779_1.jpg",
-    "url": "https://midislandrealty.com/listing/6131-drinkwater-rd-port-alberni-british-columbia-v9y-8w6-30600153/"
   },
   {
     "address": "4160 Steede Ave",
@@ -395,19 +405,6 @@
     "url": "https://midislandrealty.com/listing/4106-steede-ave-port-alberni-british-columbia-v9y-8b6-30513906/"
   },
   {
-    "address": "15 4935 Broughton St",
-    "city": "Port Alberni",
-    "price": 249000,
-    "priceText": "$249,000",
-    "beds": 3,
-    "baths": 1,
-    "sqft": 960,
-    "propertyType": "Single Family",
-    "mlsNumber": "1041985",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639186829392870000/reb1/highres/5/1041985_1.jpg",
-    "url": "https://midislandrealty.com/listing/15-4935-broughton-st-port-alberni-british-columbia-v9y-8g7-29985785/"
-  },
-  {
     "address": "Lot 2 Kirkpatrick Rd E",
     "city": "Port Alberni",
     "price": 299000,
@@ -684,19 +681,6 @@
     "mlsNumber": "1055344",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639324114953800000/reb1/highres/4/1055344_1.jpg",
     "url": "https://midislandrealty.com/listing/5211-compton-rd-port-alberni-british-columbia-v9y-7b5-30583124/"
-  },
-  {
-    "address": "3713 Haslam Rd",
-    "city": "Port Alberni",
-    "price": 509000,
-    "priceText": "$509,000",
-    "beds": 2,
-    "baths": 2,
-    "sqft": 1795,
-    "propertyType": "Single Family",
-    "mlsNumber": "1055288",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639323305434200000/reb1/highres/8/1055288_1.jpg",
-    "url": "https://midislandrealty.com/listing/3713-haslam-rd-port-alberni-british-columbia-v9y-6a5-30580413/"
   },
   {
     "address": "4933 Spencer St",
@@ -1250,19 +1234,6 @@
     "url": "https://midislandrealty.com/listing/1257-lynn-rd-tofino-british-columbia-v0r-2z0-29565520/"
   },
   {
-    "address": "4581 Wellington Ave",
-    "city": "Port Alberni",
-    "price": 649000,
-    "priceText": "$649,000",
-    "beds": 4,
-    "baths": 2,
-    "sqft": 1575,
-    "propertyType": "Single Family",
-    "mlsNumber": "1047115",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639226549704430000/reb1/highres/5/1047115_1.jpg",
-    "url": "https://midislandrealty.com/listing/4581-wellington-ave-port-alberni-british-columbia-v9y-7l4-30169016/"
-  },
-  {
     "address": "3180 7th Ave",
     "city": "Port Alberni",
     "price": 699000,
@@ -1447,16 +1418,6 @@
     "mlsNumber": "1009147",
     "photo": "https://ddfcdn.realtor.ca/listings/TS638896849384270000/reb1/highres/7/1009147_1.jpg",
     "url": "https://midislandrealty.com/listing/338-pacific-cres-ucluelet-british-columbia-v0r-3a0-28683277/"
-  },
-  {
-    "address": "603 Pfeiffer Cres",
-    "city": "Tofino",
-    "price": 669000,
-    "priceText": "$669,000",
-    "propertyType": "Vacant Land",
-    "mlsNumber": "1032700",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639293904416130000/reb1/highres/0/1032700_1.jpg",
-    "url": "https://midislandrealty.com/listing/603-pfeiffer-cres-tofino-british-columbia-v0r-2z0-29641664/"
   },
   {
     "address": "1033 Seventh Ave",
@@ -1994,19 +1955,6 @@
     "url": "https://midislandrealty.com/listing/1294-lynn-rd-tofino-british-columbia-v0r-2z0-28657112/"
   },
   {
-    "address": "1708 Rainforest Lane",
-    "city": "Ucluelet",
-    "price": 2588000,
-    "priceText": "$2,588,000",
-    "beds": 4,
-    "baths": 3,
-    "sqft": 2744,
-    "propertyType": "Single Family",
-    "mlsNumber": "1021987",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639093649092900000/reb1/highres/7/1021987_1.jpg",
-    "url": "https://midislandrealty.com/listing/1708-rainforest-lane-ucluelet-british-columbia-v0r-3a0-29201253/"
-  },
-  {
     "address": "103 5535 Woodland Cres E",
     "city": "Port Alberni",
     "price": 460000,
@@ -2310,16 +2258,6 @@
     "mlsNumber": "1026365",
     "photo": "https://ddfcdn.realtor.ca/listings/TS639080701812530000/reb1/highres/5/1026365_1.jpg",
     "url": "https://midislandrealty.com/listing/sl2-kvarno-island-ucluelet-british-columbia-v0r-3a0-29417458/"
-  },
-  {
-    "address": "4425 Gertrude St",
-    "city": "Port Alberni",
-    "price": 459000,
-    "priceText": "$459,000",
-    "propertyType": "Office",
-    "mlsNumber": "1039894",
-    "photo": "https://ddfcdn.realtor.ca/listings/TS639167743962000000/reb1/highres/4/1039894_1.jpg",
-    "url": "https://midislandrealty.com/listing/4425-gertrude-st-port-alberni-british-columbia-v9y-6j7-29888720/"
   },
   {
     "address": "356-360 Main St",
